@@ -5,59 +5,226 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Quick Notes</title>
         <link rel="stylesheet" href="style.css">
-    </head>
-
-    <body>
-        <header>
-            <h1>Quick Notes</h1>
-            <p>simple notes, all in one place.</p>
-        </header>
-
-        <main>
-
-            <section class="note-editor">
-                <input type="text" id="noteTitle" placeholder="Note Title">
-
-                <textarea id="noteContent" placeholder="Write your note here...">
-        </textarea>
-
-        <div class="editor-buttons">
-            <button id="saveNote">Save Notes</button>
-            <button id="clearNotes">Clear</button>
-        </div>
-
-        <p id="wordCount">0 words</p>
-            </section>
-
-            <section class="notes-section">
-
-                <div class="notes-top">
-                    <h2>My Notes</h2>
-
-                    <div class="notes-tools">
-                        <input type="text" id="searchNotes" placeholder="Search notes...">
-
-                        <button id="showAll">All</button>
-                        <button id="showPinned">Pinned</button>
+        </head>
+        <body>
+            <header>
+                <div class="header-content">
+                    <div>
+                        <h1>Quick Notes</h1>
+                        <p>Simple notes, all in one place.</p>
                     </div>
+
+                    <button id="themeToggle">Dark mode</button>
+                </div>
+            </header>
+
+            <main>
+                <section class="note-editor">
+
+                    <input
+                    type="text"
+                    id="noteTitle"
+                    placeholder="Note Title">
+
+                    <div class="editor-toolbar">
+
+                        <button id="boldButton" type="button">
+                            B
+                        </button>
+
+                        <button id="italicButton" type="button">
+                            I
+                        </button>
+
+
+                        <button id="underlineButton" type="button">
+                            U
+                        </button>
+
+                        <label for="fontColor">
+                            Text Color
+                        </label>
+
+                        <input 
+                        type="color"
+                        id="fontColor"
+                        value="#222222">
+                    </div>
+
+                    <div
+                    id="noteContent"
+                    class="note-content"
+                    contenteditable="true"
+                    data-placeholde="Write your note here....">
                 </div>
 
-                <div id="notesList">
+                <div class="editor-options">
 
-                    <div class="empty-message">
-                        <p>No notes yet.</p>
-                        <span>create your first note above.</span>
+                    <select id="noteCategory">
+                        <option value="General">General</option>
+                        <option value="School">School</option>
+                        <option value="Ideas">Ideas</option>
+                        <option value="Personal">Personal</option>
+                        <option value="Todo">To-do</option>
+                    </select>
+
+                    <select id="noteColor">
+                        <option value="default">Default</option>
+                        <option value="yellow">Yellow</option>
+                        <option value="blue">Blue</option>
+                        <option value="green">Green</option>
+                        <option value="pink">Pink</option>
+                    </select>
+                </div>
+
+                <div class="editor-buttons">
+
+                    <button id="saveNote">
+                        Save Notes
+                    </button>
+
+                    <button id="clearNotes">
+                        Clear
+                    </button>
+                </div>
+
+                <p id="wordCount">
+                    0 words
+                </p>
+
+                <p id="characterCount">
+                    0 characters
+                </p>
+                </section>
+
+                <section class="notes-section">
+
+                    <div class="notes-top">
+
+                        <h2>My Notes</h2>
+
+                        <div class="notes-tools">
+
+                            <input 
+                            type="text"
+                            id="searchNotes"
+                            placeholder="Search notes...">
+
+                            <button id="showAll">
+                                All
+                            </button>
+
+                            <button id="showPinned">
+                                Pinned
+                            </button>
+                        </div>
                     </div>
-                </div> 
 
-            </section>
+                    <div class="notes-controls">
 
-        </main>
+                        <select id="categoryFilter">
 
-        <footer>
-            <p>Quick Notes</p>
-        </footer>
+                            <option value="all">
+                                All categories
+                            </option>
 
-        <script src="script.js"></script>
-    </body>
+                            <option value="General">
+                                General
+                            </option>
+
+                            <option value="School">
+                                School
+                            </option>
+
+                            <option value="Ideas">
+                                Ideas
+                            </option>
+
+                            <option value="Personal">
+                                Personal
+                            </option>
+
+                            <option value="To-do">
+                                To-do
+                            </option>
+                        </select>
+
+                        <select id="sortNotes">
+
+                            <option value="newest">
+                                Newest
+                            </option>
+
+                            <option value="oldest">
+                                Oldest
+                            </option>
+
+                            <option value="a-z">
+                                A-Z
+                            </option>
+                        </select>
+
+                        <button id="exportNotes">
+                            Export
+                        </button>
+                    </div>
+
+                    <div 
+                    id="notesList"
+                    class="notes-list">
+
+                    <div class="empty-messages">
+
+                        <p>
+                            No notes yet.
+                        </p>
+
+                        <span>
+                            create your first note above.
+                        </span>
+                    </div>
+                </div>
+                </section>
+
+                <section class="notes-stats">
+
+                    <div>
+                        <strong id="totalNotes">
+                            0
+                        </strong>
+                        <span>
+                            Notes
+                        </span>
+                    </div>
+
+                    <div>
+                        <strong id="totalPinned">
+                            0
+                        </strong>
+
+                        <span>
+                            Pinned
+                        </span>
+                    </div>
+
+                    <div>
+                        <strong id="totalWords">
+                            0
+                        </strong>
+
+                        <span>
+                            Words
+                        </span>
+                    </div>
+                </section>
+            </main>
+
+            <footer>
+                <p>
+                    Quick Notes
+                </p>
+            </footer>
+
+            <script src="script.js"></script>
+        </body>
 </html>
