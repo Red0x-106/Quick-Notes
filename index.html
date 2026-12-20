@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Quick Notes</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>Quick Notes</h1>
+            <p>simple notes, all in one place.</p>
+        </header>
+
+        <main>
+
+            <section class="note-editor">
+                <input type="text" id="noteTitle" placeholder="Note Title">
+
+                <textarea id="noteContent" placeholder="Write your note here...">
+        </textarea>
+
+        <div class="editor-buttons">
+            <button id="saveNote">Save Notes</button>
+            <button id="clearNotes">Clear</button>
+        </div>
+
+        <p id="wordCount">0 words</p>
+            </section>
+
+            <section class="notes-section">
+
+                <div class="notes-top">
+                    <h2>My Notes</h2>
+
+                    <div class="notes-tools">
+                        <input type="text" id="searchNotes" placeholder="Search notes...">
+
+                        <button id="showAll">All</button>
+                        <button id="showPinned">Pinned</button>
+                    </div>
+                </div>
+
+                <div id="notesList">
+
+                    <div class="empty-message">
+                        <p>No notes yet.</p>
+                        <span>create your first note above.</span>
+                    </div>
+                </div> 
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Quick Notes</p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
