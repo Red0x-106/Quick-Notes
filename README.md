@@ -4,6 +4,8 @@ quicknotes is a simple notes website where you can create and manage your notes 
 
 it lets you write notes, edit them, delete them and pin the important ones.
 
+site: [notes.red0x.xyz](https://notes.red0x.xyz/)
+
 <img width="1365" height="677" alt="image" src="https://github.com/user-attachments/assets/406d3e5b-1af5-4f49-96e5-b7aa7078a2c8" />
 
 
